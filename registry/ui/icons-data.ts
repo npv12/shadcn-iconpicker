@@ -239,6 +239,11 @@ export const iconsData: Array<{
     "tags": ["$extends:app-window-mac","$group:plus","open","install","tab","expand"]
   },
   {
+    "name": "app-window-mac-x",
+    "categories": ["$extends:app-window-mac"],
+    "tags": ["$extends:app-window-mac","$group:x","uninstall","crash","quit"]
+  },
+  {
     "name": "app-window-mac",
     "categories": ["$extends:app-window"],
     "tags": ["$extends:app-window","preferences","macos","osx","desktop","title bar","traffic lights","close button","minimize","maximize","native app"]
@@ -252,6 +257,11 @@ export const iconsData: Array<{
     "name": "app-window-plus",
     "categories": ["layout","design","development","files"],
     "tags": ["$extends:app-window","$group:plus","open","install","tab","expand"]
+  },
+  {
+    "name": "app-window-x",
+    "categories": ["layout","design","development","files"],
+    "tags": ["$extends:app-window","$group:x","uninstall","crash","terminate"]
   },
   {
     "name": "app-window",
@@ -2469,6 +2479,11 @@ export const iconsData: Array<{
     "tags": ["$group:letter","uppercase","z-axis","axis","sleep","rest","impedance","electricity","atomic number","chemistry"]
   },
   {
+    "name": "circle-list",
+    "categories": ["$extends:list","layout"],
+    "tags": ["$extends:list","bullets","unordered","items","menu","navigation","view","button"]
+  },
+  {
     "name": "circle-minus",
     "categories": ["math"],
     "tags": ["$group:minus","decrease","calculate","line","operator","code","coding","minimum","downgrade"]
@@ -3362,6 +3377,11 @@ export const iconsData: Array<{
     "name": "disc",
     "categories": ["devices","multimedia"],
     "tags": ["album","music","songs","format","cd","dvd","vinyl","sleeve","cover","platinum","compilation","ep","recording","playback","spin","rotate","rpm","dj"]
+  },
+  {
+    "name": "display-port",
+    "categories": ["devices","multimedia","connectivity"],
+    "tags": ["$extends:hdmi-port","cable","monitor","screen","digital display","video interface","display interface","computer display","graphics","high resolution"]
   },
   {
     "name": "divide",
@@ -5654,19 +5674,39 @@ export const iconsData: Array<{
     "tags": ["$group:line","style","dashed","border"]
   },
   {
-    "name": "link-2-off",
-    "categories": ["$extends:link-2"],
-    "tags": ["$extends:link-2","$group:off","unchain"]
+    "name": "link-broken",
+    "categories": ["$extends:link"],
+    "tags": ["$extends:link","unlink","unchain"]
   },
   {
-    "name": "link-2",
+    "name": "link-horizontal-broken",
+    "categories": ["$extends:link-broken"],
+    "tags": ["$extends:link-broken"]
+  },
+  {
+    "name": "link-horizontal-off",
+    "categories": ["$extends:link-off"],
+    "tags": ["$extends:link-off"]
+  },
+  {
+    "name": "link-horizontal",
     "categories": ["$extends:link"],
     "tags": ["$extends:link"]
   },
   {
+    "name": "link-interlocked",
+    "categories": ["$extends:link"],
+    "tags": ["$extends:link"]
+  },
+  {
+    "name": "link-off",
+    "categories": ["$extends:link"],
+    "tags": ["$extends:link","$group:off","unlink","unchain"]
+  },
+  {
     "name": "link",
     "categories": ["text"],
-    "tags": ["chain","url","www","http","https","website"]
+    "tags": ["chain","url","www","http","https","website","hyperlink","web address"]
   },
   {
     "name": "list-check",
@@ -8974,6 +9014,11 @@ export const iconsData: Array<{
     "tags": ["books","reading","written","authors","stories","fiction","novels","information","knowledge","education","high school","university","college","academy","learning","study","research","collection","vinyl","records","albums","music","package"]
   },
   {
+    "name": "square-list",
+    "categories": ["$extends:list","layout"],
+    "tags": ["$extends:list","bullets","unordered","items","menu","navigation","view","toolbar","button"]
+  },
+  {
     "name": "square-menu",
     "categories": ["layout"],
     "tags": ["bars","navigation","hamburger","options","menu bar","panel"]
@@ -10107,16 +10152,6 @@ export const iconsData: Array<{
     "name": "university",
     "categories": ["buildings","navigation","education"],
     "tags": ["building","education","childhood","school","college","academy","institute"]
-  },
-  {
-    "name": "unlink-2",
-    "categories": ["$extends:unlink"],
-    "tags": ["$extends:unlink"]
-  },
-  {
-    "name": "unlink",
-    "categories": ["text"],
-    "tags": ["url","unchain"]
   },
   {
     "name": "unplug",
