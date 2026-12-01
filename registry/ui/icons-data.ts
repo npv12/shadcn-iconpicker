@@ -19,11 +19,6 @@ export const iconsData: Array<{
     "tags": ["$group:letter","letter","font size","formatting"]
   },
   {
-    "name": "accessibility",
-    "categories": ["accessibility","medical"],
-    "tags": ["disability","disabled","dda","wheelchair"]
-  },
-  {
     "name": "activity",
     "categories": ["medical","account","social"],
     "tags": ["pulse","action","motion","movement","exercise","fitness","healthcare","heart rate monitor","vital signs","vitals","emergency room","er","intensive care","hospital","defibrillator","earthquake","seismic","magnitude","richter scale","aftershock","tremor","shockwave","audio","waveform","synthesizer","synthesiser","music"]
@@ -987,11 +982,6 @@ export const iconsData: Array<{
     "name": "biceps-flexed",
     "categories": ["emoji","sports"],
     "tags": ["arm","muscle","strong","working out","athletic","toned","muscular","forelimb","curled"]
-  },
-  {
-    "name": "bike",
-    "categories": ["transportation"],
-    "tags": ["bicycle","transport","trip"]
   },
   {
     "name": "binary",
@@ -7139,9 +7129,74 @@ export const iconsData: Array<{
     "tags": ["eau de parfum","eau de toilette","essence","aftershave","cologne","aroma","fragrance","smell","scent","bouquet","gift","duty free","spray","puff","atomizer","mist","beauty","skincare","cosmetics"]
   },
   {
-    "name": "person-standing",
+    "name": "person-arms-spread",
     "categories": ["accessibility","people"],
-    "tags": ["people","human","accessibility","stick figure"]
+    "tags": ["$group:person","accessibility","inclusion","universal","stretching","posture","balance","anatomy","measurements"]
+  },
+  {
+    "name": "person-cycling",
+    "categories": ["transportation","people","sports"],
+    "tags": ["$group:person","bicycle","bike","cyclist","ride","pedal","race","road race","track","velodrome","bmx","mountain bike","time trial","triathlon","olympics","athlete","commute","transport","trip","exercise","fitness","bicycling","bicyclist","biking","rider"]
+  },
+  {
+    "name": "person-ellipse",
+    "categories": ["people","navigation","travel"],
+    "tags": ["$group:person","street view","street","panorama","panoramic","360","maps","location","navigation","viewpoint","virtual tour","street-level","360-degree","immersive","exploration"]
+  },
+  {
+    "name": "person-height",
+    "categories": ["people","medical","shopping"],
+    "tags": ["$group:person","measurement","stature","tall","short","growth","ruler","scale","sizing","centimeters","cm","feet","inches","bmi","anthropometry","body measurements","body mass index"]
+  },
+  {
+    "name": "person-running",
+    "categories": ["people","sports"],
+    "tags": ["$group:person","run","jogging","jog","sprint","marathon","athletics","track","relay","triathlon","olympics","race","pace","exercise","fitness","cardio","athlete","runner","cross-country","endurance","road running","treadmill"]
+  },
+  {
+    "name": "person-sitting",
+    "categories": ["people","transportation","medical"],
+    "tags": ["$group:person","seated","seat","chair","rest","sedentary","posture","ergonomics","passenger","waiting","sit","sitter","occupant"]
+  },
+  {
+    "name": "person-swimming",
+    "categories": ["people","sports"],
+    "tags": ["$group:person","swim","swimmer","pool","water","aquatic","freestyle","backstroke","breaststroke","butterfly","medley","open water","triathlon","olympics","laps","exercise","fitness"]
+  },
+  {
+    "name": "person-walking-cane",
+    "categories": ["people","accessibility","transportation"],
+    "tags": ["$group:person","white cane","blind","blindness","low vision","visual impairment","accessibility","orientation","mobility","independence","pedestrian","tactile","guidance","mobility aid","wayfinding","vision loss","visually impaired"]
+  },
+  {
+    "name": "person-walking-stick",
+    "categories": ["people","travel","accessibility","medical"],
+    "tags": ["$group:person","cane","support","balance","assistance","assisted","rehabilitation","physiotherapy","accessibility","disability","mobility","mobility aid","walking aid","limited mobility"]
+  },
+  {
+    "name": "person-walking",
+    "categories": ["people","transportation","sports","navigation"],
+    "tags": ["$group:person","walk","pedestrian","steps","stroll","hike","hiking","footpath","fitness","exercise","ambulation","trekking","trail","outdoors"]
+  },
+  {
+    "name": "person-wheelchair-mobility",
+    "categories": ["people","accessibility","medical","transportation"],
+    "tags": ["$group:person","accessibility","accessible","disability","disabled","dda","independence","active","adaptive","adaptive sports","propulsion"]
+  },
+  {
+    "name": "person-wheelchair",
+    "categories": ["people","accessibility","medical","transportation"],
+    "tags": ["$group:person","accessibility","accessible","disability","disabled","seating","parking","ramp","assistance"]
+  },
+  {
+    "name": "person",
+    "categories": ["accessibility","people","medical"],
+    "tags": ["$group:person","upright","posture","stance","idle","activity","accessibility","passenger"]
+  },
+  {
+    "name": "persons-holding-hands",
+    "categories": ["people","social"],
+    "tags": ["$group:person","together","pair","couple","relationship","friendship","companionship","partnership","family","community","support","unity","connection","solidarity","togetherness","bond","cooperation"]
   },
   {
     "name": "phi",
@@ -8047,6 +8102,11 @@ export const iconsData: Array<{
     "name": "search-slash",
     "categories": ["$extends:search"],
     "tags": ["$extends:search","stop","clear","cancel","abort","/"]
+  },
+  {
+    "name": "search-sparkles",
+    "categories": ["$extends:search","ai"],
+    "tags": ["$extends:search","$group:sparkles","semantic"]
   },
   {
     "name": "search-x",
