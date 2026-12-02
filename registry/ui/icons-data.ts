@@ -1444,6 +1444,16 @@ export const iconsData: Array<{
     "tags": ["$extends:bug","$group:play","reproduce"]
   },
   {
+    "name": "bug-stop",
+    "categories": ["$extends:bug"],
+    "tags": ["$extends:bug","$group:stop"]
+  },
+  {
+    "name": "bug-x",
+    "categories": ["$extends:bug"],
+    "tags": ["$extends:bug","$group:x","invalid","unresolved"]
+  },
+  {
     "name": "bug",
     "categories": ["development","animals"],
     "tags": ["issue","error","defect","testing","troubleshoot","problem","report","debug","code","insect","beetle"]
@@ -4704,6 +4714,21 @@ export const iconsData: Array<{
     "tags": ["table","rows","columns"]
   },
   {
+    "name": "grid-lines-horizontal",
+    "categories": ["layout","design","text"],
+    "tags": ["$extends:rows-3","table","rows","borders","dividers","separators","spreadsheet","stripes","ruled"]
+  },
+  {
+    "name": "grid-lines-vertical",
+    "categories": ["layout","design","text"],
+    "tags": ["$extends:columns-3","table","columns","borders","dividers","separators","spreadsheet"]
+  },
+  {
+    "name": "grid-lines",
+    "categories": ["layout","design","text","tools","math","gaming"],
+    "tags": ["$extends:grid-3x3","cells","borders","dividers","separators","spreadsheet","borderless","frameless","guides","number","pound","tic-tac-toe","noughts and crosses"]
+  },
+  {
     "name": "grip-horizontal",
     "categories": ["$extends:grip"],
     "tags": ["$extends:grip"]
@@ -4812,6 +4837,11 @@ export const iconsData: Array<{
     "name": "handle-bottom-right",
     "categories": ["design","layout"],
     "tags": ["$group:position-bottom","$group:position-right","mouse","grab","handle","move","drag","resize","corner"]
+  },
+  {
+    "name": "hands-folded",
+    "categories": ["social","emoji"],
+    "tags": ["prayer","namaste","anjali mudra","blessing","worship","spiritual","religious","please","thanks","thank you","gratitude","greeting","respect","begging","faith","meditation","mindfulness"]
   },
   {
     "name": "handshake",
@@ -5042,6 +5072,11 @@ export const iconsData: Array<{
     "name": "house-plug",
     "categories": ["buildings","home","sustainability"],
     "tags": ["$extends:house","autarky","energy"]
+  },
+  {
+    "name": "house-plus-center",
+    "categories": ["$extends:house","medical"],
+    "tags": ["$extends:house","$group:plus","$group:position-center","house","medical","health","clinic","healthcare","cross","first aid","doctor","home care","home visit","telemedicine","remote care"]
   },
   {
     "name": "house-plus",
@@ -6674,19 +6709,19 @@ export const iconsData: Array<{
     "tags": ["arrows"]
   },
   {
-    "name": "navigation-2-off",
-    "categories": ["$extends:navigation-2"],
-    "tags": ["$extends:navigation-2","$group:off"]
-  },
-  {
-    "name": "navigation-2",
-    "categories": ["$extends:navigation"],
-    "tags": ["$extends:navigation"]
-  },
-  {
     "name": "navigation-off",
     "categories": ["$extends:navigation"],
     "tags": ["$extends:navigation","$group:off"]
+  },
+  {
+    "name": "navigation-vertical-off",
+    "categories": ["$extends:navigation-vertical"],
+    "tags": ["$extends:navigation-vertical","$group:off"]
+  },
+  {
+    "name": "navigation-vertical",
+    "categories": ["$extends:navigation"],
+    "tags": ["$extends:navigation"]
   },
   {
     "name": "navigation",
@@ -7637,6 +7672,11 @@ export const iconsData: Array<{
     "name": "rectangle-horizontal",
     "categories": ["shapes","design"],
     "tags": ["rectangle","aspect ratio","16:9","horizontal","shape","widget","card","panel","banner","block","frame","artboard","slide","landscape"]
+  },
+  {
+    "name": "rectangle-vertical-arrow-down",
+    "categories": ["connectivity","devices"],
+    "tags": ["$extends:download","$extends:rectangle-vertical","$group:direction-down","smartphone","cellphone","mobile","iphone","app","file","application"]
   },
   {
     "name": "rectangle-vertical",
@@ -8760,13 +8800,13 @@ export const iconsData: Array<{
   },
   {
     "name": "square-axis-horizontal",
-    "categories": ["design","photography"],
-    "tags": ["$group:reflect","alignment","centerline"]
+    "categories": ["design","photography","layout"],
+    "tags": ["$group:reflect","alignment","centerline","split","divide"]
   },
   {
     "name": "square-axis-vertical",
-    "categories": ["design","photography"],
-    "tags": ["$group:reflect","alignment","centerline"]
+    "categories": ["design","photography","layout"],
+    "tags": ["$group:reflect","alignment","centerline","split","divide"]
   },
   {
     "name": "square-bookmark",
@@ -9207,16 +9247,6 @@ export const iconsData: Array<{
     "name": "square-sparkles",
     "categories": ["photography","multimedia","ai"],
     "tags": ["$group:sparkles","picture","photo"]
-  },
-  {
-    "name": "square-split-horizontal",
-    "categories": ["layout"],
-    "tags": ["split","divide"]
-  },
-  {
-    "name": "square-split-vertical",
-    "categories": ["layout"],
-    "tags": ["split","divide"]
   },
   {
     "name": "square-square",
@@ -10342,6 +10372,11 @@ export const iconsData: Array<{
     "name": "user-round-star",
     "categories": ["$extends:user-round"],
     "tags": ["$extends:user-round","$group:star","admin","avatar","moderator","verified","badge","champion"]
+  },
+  {
+    "name": "user-round-stethoscope",
+    "categories": ["$extends:user-round","medical"],
+    "tags": ["$extends:user-round","doctor","physician","clinician","practitioner","healthcare","medical","medicine","hospital","clinic","stethoscope","health","consultation","examination","diagnosis","care provider","medical staff"]
   },
   {
     "name": "user-round-x",
