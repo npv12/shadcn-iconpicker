@@ -1609,6 +1609,11 @@ export const iconsData: Array<{
     "tags": ["$extends:calendar","range","period","week","weekly"]
   },
   {
+    "name": "calendar-rss",
+    "categories": ["$extends:calendar","social","communication"],
+    "tags": ["$extends:calendar","feed","subscribe","subscription","publish","publishing","schedule","events","ics","broadcast","syndication","updates","notifications","upcoming","agenda","public","live","follow","following","digest","channels"]
+  },
+  {
     "name": "calendar-search",
     "categories": ["$extends:calendar"],
     "tags": ["$extends:calendar","$group:search","events"]
@@ -1637,6 +1642,16 @@ export const iconsData: Array<{
     "name": "calendars",
     "categories": ["time"],
     "tags": ["date","month","year","event","dates","months","years","events"]
+  },
+  {
+    "name": "camcorder-off",
+    "categories": ["$extends:camcorder"],
+    "tags": ["$extends:camcorder","$group:off"]
+  },
+  {
+    "name": "camcorder",
+    "categories": ["photography","devices","multimedia"],
+    "tags": ["camera","video","recording","capture","footage","film","movie","lens","equipment"]
   },
   {
     "name": "camera-off",
@@ -5127,6 +5142,11 @@ export const iconsData: Array<{
     "name": "image-down",
     "categories": ["$extends:image"],
     "tags": ["$extends:image","$group:direction-down","download","save","export"]
+  },
+  {
+    "name": "image-exclamation-point",
+    "categories": ["$extends:image","notifications"],
+    "tags": ["$extends:image","$group:exclamation-mark","low resolution","corrupted","broken","invalid","sensitive"]
   },
   {
     "name": "image-minus",
