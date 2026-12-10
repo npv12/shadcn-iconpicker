@@ -6595,13 +6595,13 @@ export const iconsData: Array<{
   },
   {
     "name": "mountain-snow",
-    "categories": ["nature"],
-    "tags": ["alpine","climb","snow"]
+    "categories": ["$extends:mountain"],
+    "tags": ["$extends:mountain","winter","ice","glacier","ski","skiing","snowboarding","resort","cold"]
   },
   {
     "name": "mountain",
-    "categories": ["nature"],
-    "tags": ["climb","hike","rock"]
+    "categories": ["nature","travel","sports"],
+    "tags": ["climb","hike","rock","peak","summit","terrain","elevation","altitude","landscape","outdoors","wilderness","hiking","trekking","mountaineering","alpine","ridge","cliff"]
   },
   {
     "name": "mouse-left",
