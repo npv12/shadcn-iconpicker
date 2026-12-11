@@ -4,33 +4,33 @@ import { PreviewCode } from "../preview-code";
 export function IconPickerExample() {
     const icons: IconData[] = [
         {
-            name: "github",
+            name: "git-branch",
             tags: ["git", "social"],
             categories: ["social"]
         },
         {
-            name: "twitter",
-            tags: ["X", "social"],
+            name: "at-sign",
+            tags: ["mention", "social"],
             categories: ["social"]
         },
         {
-            name: "facebook",
-            tags: ["meta", "fb", "social"],
+            name: "message-circle",
+            tags: ["chat", "social"],
             categories: ["social"]
         },
         {
-            name: "instagram",
-            tags: ["meta", "ig", "social"],
+            name: "camera",
+            tags: ["photo", "social"],
             categories: ["social"]
         },
         {
-            name: "linkedin",
-            tags: ["linkedin", "social"],
+            name: "briefcase",
+            tags: ["work", "social"],
             categories: ["social"]
         },
         {
-            name: "youtube",
-            tags: ["yt", "social"],
+            name: "play",
+            tags: ["video", "social"],
             categories: ["social"]
         }
     ];
@@ -45,33 +45,33 @@ import { IconPicker, IconList } from "@/components/ui/icon-picker";
 export function IconPickerExample() {
     const icons: IconList = [
         {
-            name: "github",
+            name: "git-branch",
             tags: ["git", "social"],
             categories: ["social"]
         },
         {
-            name: "twitter",
-            tags: ["X", "social"],
+            name: "at-sign",
+            tags: ["mention", "social"],
             categories: ["social"]
         },
         {
-            name: "facebook",
-            tags: ["meta", "fb", "social"],
+            name: "message-circle",
+            tags: ["chat", "social"],
             categories: ["social"]
         },
         {
-            name: "instagram",
-            tags: ["meta", "ig", "social"],
+            name: "camera",
+            tags: ["photo", "social"],
             categories: ["social"]
         },
         {
-            name: "linkedin",
-            tags: ["linkedin", "social"],
+            name: "briefcase",
+            tags: ["work", "social"],
             categories: ["social"]
         },
         {
-            name: "youtube",
-            tags: ["yt", "social"],
+            name: "play",
+            tags: ["video", "social"],
             categories: ["social"]
         }
     ];
