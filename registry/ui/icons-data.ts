@@ -5409,6 +5409,16 @@ export const iconsData: Array<{
     "tags": ["$extends:laptop-minimal","$group:check"]
   },
   {
+    "name": "laptop-minimal-off",
+    "categories": ["devices","connectivity"],
+    "tags": ["$extends:laptop-minimal","$group:off","share","offline","disconnected","stop sharing","sign out","revoke"]
+  },
+  {
+    "name": "laptop-minimal-x",
+    "categories": ["devices"],
+    "tags": ["$extends:laptop-minimal","$group:x","stop","disconnected","unsupported","end session","crash"]
+  },
+  {
     "name": "laptop-minimal",
     "categories": ["$extends:laptop"],
     "tags": ["$extends:laptop"]
@@ -5537,6 +5547,11 @@ export const iconsData: Array<{
     "name": "leafy-green",
     "categories": ["food-beverage","sustainability"],
     "tags": ["salad","lettuce","vegetable","chard","cabbage","bok choy"]
+  },
+  {
+    "name": "leather-off",
+    "categories": ["$extends:leather"],
+    "tags": ["$extends:leather","$group:off","animal-free","cruelty-free","vegan","vegan leather","faux leather","synthetic leather","imitation leather"]
   },
   {
     "name": "leather",
@@ -7139,6 +7154,11 @@ export const iconsData: Array<{
     "tags": ["attachment","file"]
   },
   {
+    "name": "parallelogram",
+    "categories": ["math","shapes"],
+    "tags": ["shape","quadrilateral","math","skew","shear","slant","oblique","transform","geometry","flowchart","diagram","input","output"]
+  },
+  {
     "name": "parasol",
     "categories": ["travel","weather"],
     "tags": ["umbrella","sunshade","beach","shade","sun","protection","cover","canopy","garden","outdoors","resort","travel","vacation","holiday","summer","apparel","accessory","sunbathing","relax","tropical"]
@@ -7521,7 +7541,7 @@ export const iconsData: Array<{
   {
     "name": "pointer",
     "categories": ["cursors"],
-    "tags": ["mouse"]
+    "tags": ["mouse","hand","finger","point","pointing","index finger","tap","touch","click","select"]
   },
   {
     "name": "popcorn",
@@ -8212,6 +8232,11 @@ export const iconsData: Array<{
     "name": "search-exclamation-point",
     "categories": ["$extends:search"],
     "tags": ["$extends:search","$group:exclamation-mark","stop","anomaly"]
+  },
+  {
+    "name": "search-plus",
+    "categories": ["$extends:search"],
+    "tags": ["$extends:search","$group:plus","quick add","duplicate","upsert"]
   },
   {
     "name": "search-slash",
